@@ -4,3 +4,8 @@ Projeto de Controle de Versões
 
 Responsável: Edisander Neri Machado da Silva
 Curso: Programador FullStack
+
+Cronograma:
+- Levantamento de requisitos
+- Desenvolvimento
+- Testes
