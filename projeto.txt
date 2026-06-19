@@ -1,1 +1,6 @@
 -Projeto de Controle de Versões
+
+Projeto de Controle de Versões
+
+Responsável: Edisander Neri Machado da Silva
+Curso: Programador FullStack
